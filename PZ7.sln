@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PZ7", "PZ7\PZ7.csproj", "{AB59A20E-907F-426A-BF4D-31B9ECEAE687}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB59A20E-907F-426A-BF4D-31B9ECEAE687}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB59A20E-907F-426A-BF4D-31B9ECEAE687}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB59A20E-907F-426A-BF4D-31B9ECEAE687}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB59A20E-907F-426A-BF4D-31B9ECEAE687}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F32E0DB4-0698-4E1D-BAE6-8838B023632E}
+	EndGlobalSection
+EndGlobal
